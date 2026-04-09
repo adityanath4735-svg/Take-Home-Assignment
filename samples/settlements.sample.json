@@ -1,0 +1,21 @@
+[
+  {
+    "awbNumber": "AWB000004",
+    "settledCodAmount": 299,
+    "chargedWeight": 1.0,
+    "forwardCharge": 45,
+    "rtoCharge": 0,
+    "codHandlingFee": 4.49,
+    "settlementDate": "2026-04-01T10:00:00+05:30"
+  },
+  {
+    "awbNumber": "AWB000005",
+    "settledCodAmount": 0,
+    "chargedWeight": 0.5,
+    "forwardCharge": 35,
+    "rtoCharge": 0,
+    "codHandlingFee": 0,
+    "settlementDate": "2026-04-01T10:00:00+05:30"
+  }
+]
+

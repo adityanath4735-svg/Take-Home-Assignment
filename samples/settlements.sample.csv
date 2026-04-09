@@ -1,0 +1,5 @@
+awbNumber,settledCodAmount,chargedWeight,forwardCharge,rtoCharge,codHandlingFee,settlementDate
+AWB000001,199,0.5,45,0,2.99,2026-04-01T10:00:00+05:30
+AWB000002,0,0.8,55,0,0,2026-04-01T10:00:00+05:30
+AWB000003,499,1.5,65,80,7.49,2026-04-01T10:00:00+05:30
+
